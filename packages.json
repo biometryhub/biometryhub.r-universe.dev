@@ -1,0 +1,10 @@
+[
+    {
+        "package": "biometryassist",
+        "url": "https://github.com/biometryhub/biometryassist"
+    },
+    {
+        "package": "speed",
+        "url": "https://github.com/biometryhub/speed"
+    }
+]
